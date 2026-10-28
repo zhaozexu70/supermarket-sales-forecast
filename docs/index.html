@@ -126,6 +126,11 @@
   </section>
 
   <section>
+    <h2>折扣策略测算</h2>
+    <p class="lead">假设数量不变，把超过 20% 的折扣封顶到 20%，整体利润率从 13.36% 升到 19.41%（+6.04 个百分点；封顶 30% 时 +3.33 个百分点）；折扣 ≥ 40% 的订单行带来 93.6 万元亏损，占全部亏损的 95.2%。这是不考虑提价后销量下降的静态测算，应看作利润改善的上限（<a href="https://github.com/zhaozexu70/supermarket-sales-forecast/blob/main/analysis/discount_whatif_results.md">测算明细</a>）。</p>
+  </section>
+
+  <section>
     <h2>模型对比</h2>
     <p class="lead">18 条序列的整体 WAPE，越低越好。最终采用组合模型：两个阶段都接近最好，测试集 R² 最高（0.754）。</p>
     <div class="card">
