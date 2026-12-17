@@ -115,7 +115,7 @@
 
 ## 运行方法
 
-需要 Python 3.10 及以上和 MySQL 8。
+开发和测试环境：Windows 11、Python 3.12.6、MySQL 8.0.46；主要的包是 pandas 2.2.3、NumPy 2.2.0、statsmodels 0.15.0、LightGBM 4.7.0、Flask 3.1.3、SQLAlchemy 2.1.4、PyMySQL 1.2.3、Playwright 1.63.0。`requirements.txt` 里写的是最低版本，其他版本没有测过，个别小数位可能略有不同。
 
 ```bash
 pip install -r requirements.txt
